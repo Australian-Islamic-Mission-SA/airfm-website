@@ -2,6 +2,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "airfm-website",
   "compatibility_date": "2026-12-01",
+  // Custom domains: NOT enabled yet. DNS stays at Crazy Domains until the director agrees,
+  // and a deploy with these routes fails (or changes live DNS) before the zone is on Cloudflare.
+  // At cutover, add both as their own custom domains on this Worker (no www CNAME redirect):
+  // "routes": [
+  //   { "pattern": "airfm.com.au", "custom_domain": true },
+  //   { "pattern": "www.airfm.com.au", "custom_domain": true }
+  // ],
   "assets": {
     "directory": "./public",
     "html_handling": "auto-trailing-slash",
