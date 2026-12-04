@@ -1,9 +1,19 @@
 # Environments
 
-| Env | Branch | Worker | Hostname | Notes |
-|---|---|---|---|---|
-| Production | `main` | `airfm-website` | TODO (`www.airfm.com.au` and apex, after cutover) | Live WordPress stays untouched until cutover is approved |
-| Staging | `staging` (and any other branch) | Cloudflare preview build / `*.workers.dev` | TODO | `config.js` adds `noindex` on every host except production |
+| Env | Branch | Hostname | Notes |
+|---|---|---|---|
+| Production | `main` | `airfm.com.au` (apex; `www` handling TODO) | Not live on Cloudflare yet. The old WordPress site stays live until cutover is approved |
+| Preview / staging | any non-`main` branch | `*.previews.airfm.com.au` (planned) | Needs DNS on Cloudflare, so not available yet |
+| Proof of concept (now) | any | default `*.workers.dev` URL of the Worker | Used to show the director. Connor creates the Worker in the station's Cloudflare account |
 
-No secrets, variables or DNS records exist yet. Add each one here when created.
+## Plan
+1. **Now:** DNS stays at Crazy Domains. The site is shown on the `workers.dev` URL only. No DNS changes.
+2. **After the director agrees:** move DNS hosting to Cloudflare (copy and compare every record first, especially Google Workspace MX, SPF, DKIM, DMARC), enable previews on `*.previews.airfm.com.au`, then attach `airfm.com.au` and `www` to the Worker at cutover.
+
+## Behaviour that depends on hostname
+- `public/assets/js/config.js`: only `airfm.com.au` and `www.airfm.com.au` count as production. Every other host (`workers.dev`, `previews.airfm.com.au`, localhost) gets `<meta name="robots" content="noindex, nofollow">`.
+- No page hard-codes a domain. Links are root-relative. `sitemap.xml` must use absolute URLs, so it lists `https://airfm.com.au/...`. It is advertised only at cutover (no `Sitemap:` line in `robots.txt` yet; add it then, and submit in Search Console).
+- Note: `workers.dev` still serves `robots.txt` as "Allow", so noindex relies on the meta tag.
+
+No secrets, variables or other DNS records exist yet. Record each one here when created.
 Preview locally: `npm install && npx wrangler dev`.

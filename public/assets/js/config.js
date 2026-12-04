@@ -1,7 +1,8 @@
 // Chooses settings by hostname. No hardcoded endpoints in pages.
 (function(){
   var h=location.hostname;
-  var prod=(h==='airfm.com.au'||h==='www.airfm.com.au'); // TODO: confirm production domain
+  // Production is airfm.com.au (and www). Everything else (*.workers.dev, *.previews.airfm.com.au, localhost) is non-production.
+  var prod=(h==='airfm.com.au'||h==='www.airfm.com.au');
   window.AIRFM_CONFIG={
     env:prod?'production':'staging',
     eventsUrl:'/data/events.json',
