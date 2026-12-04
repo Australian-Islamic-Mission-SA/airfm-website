@@ -9,4 +9,6 @@ Not started. Each needs a decision from the station before work begins.
 - [ ] Final copy: About text, quotation, program guide, contact email (placeholders marked in square brackets).
 - [ ] Station-owned accounts: GitHub organisation, Cloudflare, domain, and DNS (see `docs/project-context.md` in the project brief).
 - [ ] Now-playing display, catch-up audio, stream uptime alerts.
-- [ ] Redirects for old WordPress URLs, if any are worth keeping.
+- [x] Redirects for old WordPress URLs: done in `public/_redirects`. Remove member-page entries if accounts are ever built.
+- [ ] Who edits What's on (see project brief section 5). For now edit `public/data/events.json`.
+- [ ] Radio Adelaide stream terms; catch-up audio and music licences.

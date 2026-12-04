@@ -1,0 +1,5 @@
+{
+  "_note": "Edit this file to change What's on. Add events like: { \"title\": \"Event name\", \"date\": \"2026-12-20\", \"time\": \"6pm\", \"location\": \"Venue\", \"details\": \"More info\" }. Dates are YYYY-MM-DD (Adelaide time). Past events drop off automatically.",
+  "program": { "day": "Sunday", "time": "9am–10am", "name": "[Program name to be confirmed]" },
+  "events": []
+}

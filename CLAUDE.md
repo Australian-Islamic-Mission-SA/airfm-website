@@ -1,6 +1,6 @@
 # AIRFM website
 
-Static site for AIR 101.5 FM (Adelaide Islamic Radio), served by a Cloudflare Worker with static assets.
+Static site for AIR 101.5 FM (Adelaide Islamic Radio), a weekly Sunday 9-10am program on Radio Adelaide 101.5 FM (not its own station). Served by a Cloudflare Worker with static assets.
 
 - Site files are in `public/`. Plain HTML, CSS and JS. No build step.
 - Config: `wrangler.jsonc`. Preview with `npx wrangler dev`.
@@ -9,3 +9,6 @@ Static site for AIR 101.5 FM (Adelaide Islamic Radio), served by a Cloudflare Wo
 - Placeholder text is marked in [square brackets]. Do not invent station facts; ask.
 - Do not change anything live or open a PR unless asked. Scope and ideas: `BACKLOG.md`.
 - Lessons from earlier projects: attach both apex and `www` to the Worker (else 522); DKIM CNAMEs in Cloudflare must be DNS only; match Turnstile test and real keys per environment.
+- Read `docs/project-context.md` first and keep it updated. Environments: `docs/environments.md`.
+- What's on is fed from `public/data/events.json`. `public/assets/js/config.js` picks settings by hostname and noindexes non-production hosts.
+- Australian English.
