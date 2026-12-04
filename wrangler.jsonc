@@ -9,6 +9,8 @@
   //   { "pattern": "airfm.com.au", "custom_domain": true },
   //   { "pattern": "www.airfm.com.au", "custom_domain": true }
   // ],
+  // Required by `wrangler preview` (Cloudflare Previews). Empty = previews use the top-level settings.
+  "previews": {},
   "assets": {
     "directory": "./public",
     "html_handling": "auto-trailing-slash",

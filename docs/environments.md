@@ -22,3 +22,4 @@ Preview locally: `npm install && npx wrangler dev`.
 ## Cloudflare build
 - Deploy command: `npx wrangler deploy`. Cloudflare builds the branch it is told to (production branch, default `main`) and reads `wrangler.jsonc` from that branch.
 - 2026-12-04: first build failed with "Could not detect a directory containing static files" because `main` only held the README. The site lives on a feature branch until it is merged to `main`.
+- Previews are built with `npx wrangler preview`, which needs a `previews` block in `wrangler.jsonc` (ours is empty, so previews use the top-level settings). Without it the build fails with "missing a `previews` block" (seen 2026-12-04).
