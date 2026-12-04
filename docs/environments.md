@@ -4,7 +4,8 @@
 |---|---|---|---|
 | Production | `main` | `airfm.com.au` (canonical) and `www.airfm.com.au`, both registered as custom domains on the Worker | Not live on Cloudflare yet. The old WordPress site stays live until cutover is approved |
 | Preview / staging | any non-`main` branch | `*.previews.airfm.com.au` (planned) | Needs DNS on Cloudflare, so not available yet |
-| Proof of concept (now) | any | default `*.workers.dev` URL of the Worker | Used to show the director. Connor creates the Worker in the station's Cloudflare account |
+| Proof of concept: production Worker | `main` | `airfm-website.connor-mulholland.workers.dev` | Used to show the director. Worker `airfm-website` is in Cloudflare (account created 2026-12-04) |
+| Proof of concept: previews | other branches | `<id>-airfm-website.connor-mulholland.workers.dev` | Preview URLs, noindexed by `config.js` |
 
 ## Plan
 1. **Now:** DNS stays at Crazy Domains. The site is shown on the `workers.dev` URL only. No DNS changes.
@@ -17,3 +18,7 @@
 
 No secrets, variables or other DNS records exist yet. Record each one here when created.
 Preview locally: `npm install && npx wrangler dev`.
+
+## Cloudflare build
+- Deploy command: `npx wrangler deploy`. Cloudflare builds the branch it is told to (production branch, default `main`) and reads `wrangler.jsonc` from that branch.
+- 2026-12-04: first build failed with "Could not detect a directory containing static files" because `main` only held the README. The site lives on a feature branch until it is merged to `main`.
