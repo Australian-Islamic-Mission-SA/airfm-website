@@ -1,3 +1,4 @@
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/montserrat-latin-800-normal.woff2) format("woff2")}
 :root{
   --green-900:#02241a; --green-800:#0a3d2e; --green-700:#0d5c47; --green-500:#098f00;
   --gold:#ffd700; --gold-deep:#fdb400; --cream:#f7f3e3; --ink:#12201a; --muted:#4a5a52;
@@ -33,7 +34,7 @@ h3{font-size:1.15rem;color:var(--green-800)}
 
 .hero{color:#fff;text-align:center;padding:clamp(4rem,12vw,8rem) 0;
   background:linear-gradient(rgba(2,36,26,.55),rgba(2,36,26,.7)),url(/assets/img/bg-hero.jpg) center/cover}
-.hero h1{font-size:clamp(3rem,10vw,5.5rem);color:var(--gold);margin-bottom:.2em}
+.hero h1{font-family:"Montserrat",system-ui,sans-serif;font-weight:800;font-size:clamp(2.75rem,10vw,5.5rem);letter-spacing:.01em;color:var(--gold);margin-bottom:.2em}
 .eyebrow{text-transform:uppercase;letter-spacing:.15em;font-weight:700;margin:0 0 .5rem}
 .lead{font-size:1.25rem;max-width:36rem;margin:0 auto 1.5rem}
 .btn{display:inline-block;background:var(--green-700);color:#fff;padding:.75rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--green-700)}
