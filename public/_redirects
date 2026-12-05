@@ -1,0 +1,25 @@
+# Old WordPress URLs. Member pages are retired (see BACKLOG.md).
+/login /  301
+/login/ /  301
+/register /  301
+/register/ /  301
+/user /  301
+/user/ /  301
+/members /  301
+/members/ /  301
+/account /  301
+/account/ /  301
+/logout /  301
+/logout/ /  301
+/password-reset /  301
+/password-reset/ /  301
+/whats-on-submission /whats-on/  301
+/whats-on-submission/ /whats-on/  301
+/submit-a-question-to-our-show /contact/  301
+/submit-a-question-to-our-show/ /contact/  301
+/whats-on-in-adelaide /whats-on/  301
+/whats-on-in-adelaide/ /whats-on/  301
+/category/whats-on /whats-on/  301
+/category/whats-on/ /whats-on/  301
+/construction-page /listen/  301
+/construction-page/ /listen/  301
