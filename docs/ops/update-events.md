@@ -7,7 +7,7 @@
 The What's On page reads `public/data/events.json`. Past events disappear by themselves (dates are compared with today in Adelaide time). The weekly program line (Sunday 9am–10am) comes from the same file.
 
 ## Method A (LIVE): edit the file on GitHub
-You need a GitHub login with access to `connorm-lab/airfm-website`.
+You need a GitHub login with access to `Australian-Islamic-Mission-SA/airfm-website`.
 
 1. Open the repository on GitHub, then `public` → `data` → `events.json`.
 2. Click the pencil icon (Edit).

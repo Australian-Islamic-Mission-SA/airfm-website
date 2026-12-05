@@ -11,7 +11,7 @@ Never write passwords, API keys or recovery codes here. Keep them in [the statio
 | Account | Used for | Owner (role address) | Admins / recovery people | Current state |
 |---|---|---|---|---|
 | Google Workspace | Email, Drive, Sheets | [station address] | [names] | Exists |
-| GitHub | Site code (`connorm-lab/airfm-website`) | [station organisation] | [names] | Personal account of Connor for now. To move to a station organisation |
+| GitHub | Site code (`Australian-Islamic-Mission-SA/airfm-website`) | [station organisation] | [names] | Repo now lives in the Australian-Islamic-Mission-SA GitHub organisation. Confirm owners and recovery people |
 | Cloudflare | Hosting the site | [role address] | [names] | Created 2026-12-04 under Connor. To move to station ownership |
 | Domain registrar (Crazy Domains) | `airfm.com.au` registration and DNS | [who] | [names] | Details to confirm |
 
