@@ -7,7 +7,7 @@
 Full technical detail: `docs/environments.md`. This page is the how-to.
 
 ## How the site is published
-The site is plain files in `public/`. A Cloudflare Worker with static assets serves them. Cloudflare builds from GitHub.
+The site is plain files in `public/`. A Cloudflare Worker with static assets serves them. Cloudflare builds from GitHub (repo `Australian-Islamic-Mission-SA/airfm-website`).
 
 | What | Where |
 |---|---|
