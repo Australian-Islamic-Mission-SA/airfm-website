@@ -76,3 +76,19 @@ h3{font-size:1.15rem;color:var(--green-800)}
 .events li{padding:1rem 0;border-bottom:1px solid rgba(13,92,71,.2)}
 .events h3{margin:0 0 .25rem}
 .events p{margin:.25rem 0}
+
+.form{max-width:640px;margin-top:1.5rem}
+.field{margin-bottom:1.25rem}
+.field label{display:block;font-weight:700;margin-bottom:.3rem;color:var(--green-800)}
+.req{font-weight:400;color:var(--muted);font-size:.9rem}
+.field input,.field select,.field textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:2px solid var(--green-700);border-radius:10px;padding:.65rem .8rem}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:3px solid var(--gold-deep);outline-offset:2px}
+.field [aria-invalid="true"]{border-color:#a4161a}
+.err{color:#a4161a;font-weight:700;margin:.3rem 0 0}
+.hint{color:var(--muted);font-size:.9rem;margin:.3rem 0 0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-status{padding:1rem 1.25rem;border-radius:var(--radius);margin-bottom:1.25rem;border:2px solid;font-weight:600}
+.form-status.ok{background:#e4f3e6;border-color:var(--green-500);color:var(--green-900)}
+.form-status.error{background:#fbe7e7;border-color:#a4161a;color:#5c0a0c}
+.form-status.info{background:#fff6cc;border-color:var(--gold-deep);color:#3a2d00}
+.btn:disabled{opacity:.6;cursor:wait}

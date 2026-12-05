@@ -22,8 +22,46 @@
 <main id="main">
 <section class="page-head"><div class="wrap"><h1>Contact us</h1></div></section>
 <section class="section"><div class="wrap prose">
-<p>Questions about the program, or a question for the show?</p>
-<p><strong>[Placeholder]</strong> Contact email and any other details to be supplied by the station. An online contact form will be added once the backend is set up.</p>
+<p>Questions about the program, or a question for the show? Send us a message and a volunteer will get back to you.</p>
+<p><strong>[Placeholder]</strong> Station contact email and any other details to be supplied by the station.</p>
+<form id="contact-form" class="form" novalidate>
+<div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+<div class="field">
+<label for="cf-name">Your name <span class="req">(required)</span></label>
+<input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="cf-name-err">
+<p class="err" id="cf-name-err" hidden></p>
+</div>
+<div class="field">
+<label for="cf-email">Email address <span class="req">(required)</span></label>
+<input id="cf-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="cf-email-err">
+<p class="err" id="cf-email-err" hidden></p>
+</div>
+<div class="field">
+<label for="cf-type">What is your enquiry about? <span class="req">(required)</span></label>
+<select id="cf-type" name="enquiryType" required aria-describedby="cf-type-err">
+<option value="">Please choose</option>
+<option value="general">General enquiry</option>
+<option value="volunteer">Volunteering</option>
+<option value="sponsorship">Sponsorship or advertising</option>
+<option value="technical">Technical or website issue</option>
+<option value="other">Other</option>
+</select>
+<p class="err" id="cf-type-err" hidden></p>
+</div>
+<div class="field">
+<label for="cf-message">Message <span class="req">(required)</span></label>
+<textarea id="cf-message" name="message" rows="7" maxlength="2000" required aria-describedby="cf-message-err cf-message-count"></textarea>
+<p class="hint" id="cf-message-count">0 of 2000 characters</p>
+<p class="err" id="cf-message-err" hidden></p>
+</div>
+<!-- Honeypot: hidden from people and screen readers. Bots that fill it are ignored by the backend. -->
+<div class="hp" aria-hidden="true"><label for="cf-website">Leave this field empty</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+<!-- BOT PROTECTION (PLANNED): Cloudflare Turnstile widget goes here, for example
+     <div class="cf-turnstile" data-sitekey="..."></div>
+     Its token is sent as "turnstileToken". See docs/ops/contact-form.md. Not wired yet. -->
+<div id="turnstile-slot"></div>
+<button class="btn" type="submit" id="cf-submit">Send message</button>
+</form>
 </div></section>
 </main>
 <footer class="site-footer">
@@ -35,6 +73,7 @@
 </footer>
 <script src="/assets/js/config.js"></script>
 <script src="/assets/js/site.js"></script>
+<script src="/assets/js/contact.js"></script>
 
 </body>
 </html>

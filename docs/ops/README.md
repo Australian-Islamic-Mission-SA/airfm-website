@@ -8,6 +8,7 @@ Step-by-step guides for running the AIR FM website. Written for volunteers who a
 |---|---|---|
 | [Update What's On events](update-events.md) | Anyone who adds events | LIVE (edit file). Google Sheet method is PLANNED |
 | [Deploys and previews](deploys-and-previews.md) | ICT person | LIVE on workers.dev. Custom domain is PLANNED |
+| [Contact form](contact-form.md) | ICT person | Page LIVE, sending is PLANNED |
 | [Accounts, ownership and recovery](accounts-and-recovery.md) | Committee and ICT person | Template: fill in the [square brackets] |
 
 ## Adding a new guide
