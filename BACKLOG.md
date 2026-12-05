@@ -12,3 +12,13 @@ Not started. Each needs a decision from the station before work begins.
 - [x] Redirects for old WordPress URLs: done in `public/_redirects`. Remove member-page entries if accounts are ever built.
 - [ ] Who edits What's on (see project brief section 5). For now edit `public/data/events.json`.
 - [ ] Radio Adelaide stream terms; catch-up audio and music licences.
+
+## Accounts, DNS and discovery (added 2026-12-05)
+
+AIMSA is the parent non-profit and owns all of these. Use role addresses in the station's Google Workspace for Nonprofits, MFA, and at least two recovery people.
+
+- [ ] Fix the DMARC policy (and check SPF and DKIM) after DNS moves to Cloudflare. It was not set up correctly originally. Remember DKIM CNAMEs must be DNS only.
+- [ ] Set up a Google Business Profile for AIR FM.
+- [ ] Claim the domain in Google Search Console and Bing Webmaster Tools (DNS TXT verification once DNS is in Cloudflare; submit the sitemap).
+- [ ] Set up an AWS account for AIMSA, separate from Connor's Rihla Fragrances account. Needs a role-address root email, root MFA, budget alert and an admin user or IAM Identity Center. Only needed if AWS is chosen for a backend (see the cloud platform decision).
+- [ ] More to come.
