@@ -6,6 +6,4 @@ npm install
 npm run dev     # local preview
 npm run deploy  # deploy to Cloudflare (needs station-owned account access)
 ```
-Volunteer and ICT how-to guides: [`docs/ops/`](docs/ops/README.md). Update them whenever related things change.
-
 See `CLAUDE.md` and `BACKLOG.md`.
