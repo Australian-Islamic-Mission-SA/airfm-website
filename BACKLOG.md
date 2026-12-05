@@ -21,4 +21,5 @@ AIMSA is the parent non-profit and owns all of these. Use role addresses in the 
 - [ ] Set up a Google Business Profile for AIR FM.
 - [ ] Claim the domain in Google Search Console and Bing Webmaster Tools (DNS TXT verification once DNS is in Cloudflare; submit the sitemap).
 - [ ] Set up an AWS account for AIMSA, separate from Connor's Rihla Fragrances account. Needs a role-address root email, root MFA, budget alert and an admin user or IAM Identity Center. Only needed if AWS is chosen for a backend (see the cloud platform decision).
+- [ ] Move the ops docs (`docs/ops/`) to a separate repo, and possibly build a static HTML wiki / knowledge base for AIMSA and AIR FM, possibly on a subdomain. Ideally it requires login (for example Cloudflare Access, free for up to 50 users), but public is acceptable for now. If public, keep sensitive details (account owners, recovery info) out of it.
 - [ ] More to come.
