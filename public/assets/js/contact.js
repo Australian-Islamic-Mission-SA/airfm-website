@@ -1,5 +1,5 @@
 // Contact form: validation, submit and status messages.
-// Endpoint comes from config.js (AIRFM_CONFIG.contactEndpoint).
+// Endpoint comes from config.js (AIRFM_CONFIG.contactEndpoint). Contract: docs/contact-form-contract.md
 (function(){
   var form=document.getElementById('contact-form');
   if(!form)return;
