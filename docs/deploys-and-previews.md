@@ -11,8 +11,8 @@ The site is plain files in `public/`. A Cloudflare Worker with static assets ser
 
 | What | Where |
 |---|---|
-| Live (proof of concept) | `airfm-website.connor-mulholland.workers.dev` |
-| Previews of other branches | `<id>-airfm-website.connor-mulholland.workers.dev` |
+| Live (proof of concept) | `airfm-website.ictadmin-02f.workers.dev` |
+| Previews of other branches | `<id>-airfm-website.ictadmin-02f.workers.dev` |
 | Final address (not live yet) | `airfm.com.au` and `www.airfm.com.au` |
 
 Everything except the final addresses is hidden from search engines automatically.
