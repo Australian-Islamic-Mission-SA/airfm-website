@@ -4,8 +4,8 @@
 |---|---|---|---|
 | Production | `main` | `airfm.com.au` (canonical) and `www.airfm.com.au`, both registered as custom domains on the Worker | Not live on Cloudflare yet. The old WordPress site stays live until cutover is approved |
 | Preview / staging | any non-`main` branch | `*.previews.airfm.com.au` (planned) | Needs DNS on Cloudflare, so not available yet |
-| Proof of concept: production Worker | `main` | `airfm-website.connor-mulholland.workers.dev` | Used to show the director. Worker `airfm-website` is in Cloudflare (account created 2026-12-04) |
-| Proof of concept: previews | other branches | `<id>-airfm-website.connor-mulholland.workers.dev` | Preview URLs, noindexed by `config.js` |
+| Proof of concept: production Worker | `main` | `airfm-website.ictadmin-02f.workers.dev` | Used to show the director. Worker `airfm-website` is in Cloudflare (account created 2026-12-04) |
+| Proof of concept: previews | other branches | `<id>-airfm-website.ictadmin-02f.workers.dev` | Preview URLs, noindexed by `config.js` |
 
 ## Plan
 1. **Now:** DNS stays at Crazy Domains. The site is shown on the `workers.dev` URL only. No DNS changes.
