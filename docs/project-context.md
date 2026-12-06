@@ -6,7 +6,7 @@ Copy of the project brief lives in the project files (`project-context.md`). Fac
 - Old site: WordPress (Astra, Elementor), canonical host `https://www.airfm.com.au`. Public review: see project files `discovery/current-site-review.md`.
 - Goal: static Cloudflare Worker site, deployed from GitHub, cheap and easy to hand over.
 - Pages: Home, About, What's on, Listen, Contact. What's on is fed from `public/data/events.json`.
-- Decisions (2026-12-04, Connor): skip WordPress discovery; rebuild from scratch in a similar look using logo colours; drop sign up, log in, register and submit an event (see `BACKLOG.md`); Listen page uses a placeholder stream.
+- Decisions (2026-12-04, Connor): skip WordPress discovery; rebuild from scratch in a similar look using logo colours; drop sign up, log in, register and submit an event (see `BACKLOG.md`); Listen page now embeds a proof-of-concept podcast episode (HeyGen) instead of a placeholder stream (2026-12-06; direction is moving towards a podcast).
 
 ## Open
 - Real stream URL and terms (Radio Adelaide), catch-up audio and music licences.
